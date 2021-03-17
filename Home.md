@@ -39,7 +39,8 @@ pizza
 * [required] each pizza must be able to compute its pricing
 * [required] each pizza must have no less than 2 default toppings
 * [required] each pizza must have no more than 5 total toppings
-* customer
+
+customer
 * [required] must be able to view its order history
 * [required] must be able to only order from 1 location in a 24-hour period with no reset
 * [required] must be able to only order once in a 2-hour period
