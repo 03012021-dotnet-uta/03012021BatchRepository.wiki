@@ -4,7 +4,7 @@
 ***
 
 You will create a "Store Application" for a store type of your choosing (i.e. a chain of grocery stores, a chain or jewelry stores, clothing, skateboards, etc). You will create an HTML/CSS/JS user interface Front-end (FE) that allows the user to log in, choose a store from a list of locations, view all the available products of that store, fill a cart with a user-chosen number and type of products (from a single store at a time), and then check out. The user will be able to view details of only their own past orders but will be able to view a history of order summaries (customer name and total) of any one specific location (at a time). You do not need to include an admin access. Assume any user can do/view these things. Upon log-out, the program will not quit but allow another user to log in.
-The FE will utilize a .NET ASP.NET WebApp to store data. The WebApp will use Entity Framework to persist data to a SSMS database.
+The FE will utilize a .NET ASP.NET WebAPI to store data. The WebAPI will use Entity Framework to persist data to a SSMS database.
 
 Please put thought into following SOLID principles. I will be looking for modularization of methods and creation of classes to handle logically related functionality.
 
@@ -52,7 +52,7 @@ Please put thought into following SOLID principles. I will be looking for modula
 ### product
 * has a description, price, quantity available, etc.
 ### user interface 
-* HTML, CSS, and JavaScript pages that utilize a ASP.NET Core Web Application 
+* HTML, CSS, and JavaScript pages that utilize a ASP.NET Core WebAPI
 * separate request processing and presentation concerns with MVC pattern 
 * customize the styling using stylesheets 
 * keep CodeNamesLikeThis out of the visible UI.
