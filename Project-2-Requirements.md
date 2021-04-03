@@ -50,17 +50,15 @@ You will need to create a project proposal and submit it to your trainer for app
 * Include names of all members of the team. Choose a team leader and note this here.
 * Create a detailed sales description for the project.
 * Describe a Minimum Viable Product (MVP).
-* List and describe the 3rd-party API that you want to use.
+* List and describe the 3rd-party API that you want to use and how you will use it.
 * List a minimum of 5 user stories.
 * List at least 3 stretch goals.
 * Create and display a User Interaction Model along with a link if you've designed it elsewhere.
 * Include a link to your Kanban Board (or equivalent).
 * Include a link to the repo containing your application in the Batch Org.
-
-## Additional Requirements:
 * The database model must be at least as complicated as p1. (e.g. Number of tables, Entity-Relationship complexity) 
 * This projects functionality must be at least as complex as Project 1.
-* The production version of your application must be in the Batch GitHub Organization.
+* The production version of your application must be in a repo in the Batch GitHub Organization.
 * Your CI/CD pipeline must be triggered by the Batch organization repo.
 * Name your repo by the convention 'P2_GroupName'. (eg. P2_AirlineRatingsGroup)
 * Email your proposal as a .doc or .docx to 'mark.moore@revature.com'. Name the document the same as your Group Name, with 'Proposal' appended. (eg. 'AirlineRatingsGroupProposal')
