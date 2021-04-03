@@ -60,6 +60,6 @@ You will need to create a project proposal and submit it to your trainer for app
 * This projects functionality must be at least as complex as Project 1.
 * The production version of your application must be in a repo in the Batch GitHub Organization.
 * Your CI/CD pipeline must be triggered by the Batch organization repo.
-* Name your repo by the convention 'P2_GroupName'. (eg. P2_AirlineRatingsGroup)
+* Name your public P2 repo by the convention 'P2_GroupName'. (eg. P2_AirlineRatingsGroup)
 * Email your proposal as a .doc or .docx to 'mark.moore@revature.com'. Name the document the same as your Group Name, with 'Proposal' appended. (eg. 'AirlineRatingsGroupProposal')
 * Also include your project proposal doc at the root of your p2 repo.
