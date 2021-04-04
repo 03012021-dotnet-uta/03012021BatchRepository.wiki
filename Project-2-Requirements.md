@@ -44,8 +44,6 @@ You will need to create a project proposal and submit it to your trainer for app
 * Use a Kanban board to track user stories across team efforts.
 * Have Daily Team Standup meetings.
 
-/////////////////////////////////////////////////////////////////////////////////////////////////
-
 ## Design proposal Requirements (in order):
 * Include names of all members of the team. Choose a team leader and note this here.
 * Create a detailed sales description for the project.
