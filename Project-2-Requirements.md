@@ -5,7 +5,7 @@
 
 ***
 
-You and your team will brainstorm a unique idea for a website that offers specific functionality and use a 3rd-Party API to enhance that website. Ideally, >80% of the functionality will be coded by you while <20% is implemented through a 3rd-Party API.
+You and your team will brainstorm a unique idea for a website that offers specific functionality and use a 3rd-Party API to enhance that website. Ideally, >80% of the functionality/features/offerings will be created/coded by you while <20% is implemented through a 3rd-Party API. For example, if you offer 5 features 1 of them would be provided by the external API while 4 would be unique to your site and not dependent on data supplied from the API. 
 This project will have an Angular Front-End with a RESTful API Back-End. Your team will create both of these from scratch in either Visual Studio or Visual Studio Code. This project will also make use of a 3rd-Party API to offer some specific additional functionality. 
 You will implement a CI/CD pipeline to build, test, and deploy your application using an Azure DevOps Pipeline. You will run Static Code Analysis directly from you pipeline using SonarCloud.io.
 You will need to create a project proposal and submit it to your trainer for approval.
